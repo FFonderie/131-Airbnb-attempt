@@ -3,10 +3,12 @@
 	<title>Totally Real Listings</title>
 </head>
 <body>
+	<h1>Welcome to the listings page, below you will see all listings.</h1>
+	<h2>To see details of one, simply go to </h2>
+	<h2>127.0.0.1:5000/details/"listing name"</h2>
 	{% for i in listings %}
 	<div>
 		<p>There is a Listing on {{ i }}</p>
 	</div>
 	{% endfor %}
-	<h1>
 </body>

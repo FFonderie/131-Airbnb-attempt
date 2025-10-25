@@ -1,0 +1,15 @@
+<html>
+<head>
+	<title>Booking {{bookingName}}</title>
+</head>
+<body>
+	<h1>Hello, do you want to book {{bookingName}} for $100 per day?</h1>
+	<form action="" method="POST" novalidate >
+		{{form.hidden_tag() }}
+		<p>
+			{{ form.numberOfDays.label }} <br>
+			{{ form.numberOfDays(size=32) }}
+		</p>
+		<p>{{form.submit()}}</p>
+	</form>
+</body>
